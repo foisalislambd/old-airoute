@@ -22,7 +22,7 @@
     "@swc/helpers": "0.5.23",
     "@toon-format/toon": "^4.1.0",
     "@types/mdx": "^2.0.13",
-    "@xyflow/react": "^12.11.1",
+    "@xyflow/react": "^13.1.0",
     "axios": "^1.16.1",
     "bcryptjs": "^3.0.3",
     "bottleneck": "^2.19.5",
